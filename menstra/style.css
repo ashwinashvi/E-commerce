@@ -1,0 +1,854 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+/* ----------popup------------------- */
+.popup{
+    background-color: #1D232C;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    font-size: 20px;
+}
+.popup_off{
+    font-family:"Boldonse", system-ui;
+        font-style: normal;
+        font-size: large;
+        margin: 0 5px;
+        text-align: center;
+}
+#close{
+    position: absolute;
+    right: 300px;
+    top: 10px;
+    cursor: pointer;
+}
+
+/* ------------hearder----------- */
+.header{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    background-color: white;
+    box-shadow:0px 2px 10px rgba(0,0,0) ;
+}
+.header h1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* --------------menubar-------------------- */
+#menubar{
+    font-size: 20px;
+    display: none;
+    cursor: pointer;
+    
+}
+.header_elements{
+    display:flex ;
+    gap: 80px;
+    padding: 0 20px;
+}
+.header_elements_link{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 900;
+    
+}
+.header_elements_menu{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    background-color: #1D232C;
+    color: white;
+    height: 100vh;
+    width: 50%;
+    position: fixed;
+    top: 0;
+    right: -50%;
+    transition: all;
+    transition-duration: 800ms;
+    z-index: 100;
+    
+   
+}
+#close_menu{
+    font-size: 25px;
+    position: relative;
+    top: 30px;
+    left: 93%;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+.header_elements_menu a{
+    padding: 20px;
+}
+.header_elements_menu a:hover{
+    transition:all;
+    transition-duration: 800ms;
+    background-color: white;
+    color: black;
+    border-left: solid 25px rgba(10, 178, 225, 0.747);
+    transform: translateX(10px);
+    
+}
+.header_elements_link_menu{
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 25px;
+    
+}
+
+
+/* -------------image Slider------------- */
+.main_image{
+    display: flex;
+    overflow: hidden;
+    border-radius: 10px;
+    width: 100%;
+    position: relative;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.image_slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    transition: 2s;
+    gap: 20px;
+    
+}
+.img_main{
+    width: 98vw;
+    height: 79vh;
+    border-radius: 10px;
+    filter: brightness(0.4);
+    margin-left: 0.5%;
+    
+}
+.text_content{
+    position: absolute;
+    top: 32%;
+    text-align: center;
+    left: 19%;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.text_content h1{
+    font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size:4.5vw;
+  color: white;
+
+}
+.text_content p{
+    font-size: 30px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+}
+.text_content button{
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 3px;
+    border: none;
+}
+.left_btn{
+    position: absolute;
+    top: 35%;
+    left: 10%;
+    z-index: 6;
+}
+.left_btn i{
+    font-size: 10vw;
+    cursor: pointer;
+}
+.right_btn{
+    position: absolute;
+    top: 35%;
+    right: 10%;
+    z-index: 7;
+}
+.right_btn i{
+    font-size: 10vw;
+    cursor: pointer;
+}
+
+
+/* -------------------brands---------------- */
+.brand{
+    padding: 20px;
+}
+.brand h1{
+    text-transform: uppercase;
+    font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  margin: 0 25px;
+  margin-bottom: 20px;
+}
+.brand_list{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin: 0 25px;
+}
+.brand_name{
+    width: 70px;
+   
+}
+.brand_name p{
+    text-align: center;
+    font-size: 25px;
+    margin-top: 5px;
+}
+
+.brand_name img{
+    width: 100%;
+    filter: brightness(0);
+}
+
+/* --------------costomer-------------- */
+.costomer{
+    margin: 10px 25px;
+    padding: 5px;
+}
+.costomer_header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.costomer_header h1{
+    text-transform: uppercase;
+    font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.costomer_header p{
+    font-size: 25px;
+}
+.costomer_container{
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+.costomer_container_details{
+    background-color: gainsboro;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.costomer_container_details i{
+    font-size: 40px;
+    margin-bottom: 10px;
+    
+}
+.costomer_container_details h3{
+    font-size: 20px;
+    margin-top: 15px;
+}
+.costomer_container_details p{
+    margin-top: 10px;
+}
+
+/* ----------New Arrival--------------- */
+.new_arrival{
+    padding: 20px;
+    margin: 10px 10px;
+}
+.new_arrival h1{
+    text-transform: uppercase;
+    font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.arrival_img{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 20px;
+}
+.arrival_container{
+    position: relative;
+    flex-grow: 1;
+    flex-basis: 35%;
+   
+}
+.arrival_container img{
+    width: 100%;
+    height: 90%;
+    border-radius: 10px;
+    filter: brightness(0.5);
+    
+}
+.arrival_container button{
+    padding: 10px 15px;
+    position: absolute;
+    top: 60%;
+    right: 34%;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    box-shadow: 3px 3px 10px rgba(0,0,0);
+}
+/* -------------wanded-------------- */
+.wanted{
+    padding: 20px;
+    
+}
+.wanted h1{
+    font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  margin: 0 10px;
+}
+.wanted_container{
+    display:flex;
+    justify-content: space-between;
+    overflow-x: scroll;
+    width: 100%;
+    gap: 80px;
+    margin-top: 30px;
+}
+.wanted_container::-webkit-scrollbar{
+    appearance: none;
+}
+.wanted_img{
+    position: relative;
+}
+.wanted_img img{
+    width:20vw;
+    border-radius: 10px;
+    height: 90%;
+}
+.wanted_img h4{
+    position: absolute;
+    font-size: 2vw;
+    background-color: red;
+    text-align: center;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: white;
+    top:1%;
+    left: 1%;
+}
+.wanted_img i{
+    font-size: 45px;
+    position: absolute;
+    bottom: 14%;
+    right: 8%;
+    cursor: pointer;
+}
+.far{
+    color: black;
+}
+.fas{
+    color: rgb(226, 19, 19);
+    transition: 1s;
+}
+/* -----------------ads box------------- */
+.ads_box{
+    padding: 20px;
+    background-color: #1D232C;
+    margin: 30px;
+}
+.ads_container{
+    display: flex;
+    gap: 10%;
+    align-items: center;
+}
+.ads_img img{
+    width: 40vw;
+}
+.ads_text{
+    color: white;
+    text-align:center;
+
+}
+.ads_text h1{
+    font-family:"Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 3vw;
+  text-transform: uppercase;
+}
+.ads_text h3{
+    font-size: 2vw;
+    margin-top: 20px;
+
+}
+.ads_text button{
+    padding: 10px 15px;  
+    border-radius: 10px;  
+    border: none;
+    box-shadow: 3px 5px 10px rgba(0,0,0);
+    margin-top: 40px;
+    cursor: pointer;
+    font-size: 2vw;
+}
+.input_box{
+    text-align: center;
+    margin: 20px 30px;
+}
+.input_box h1{
+    font-family:"Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal ;
+  font-size :50px;
+  margin-bottom: 5px;
+}
+.input_box p{
+    font-size: 30px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 25px;
+}
+.input_box input{
+    width: 75%;
+    height: 30px;
+    border: #1D232C solid 3px;
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+.input_box button{
+    padding: 10px 15px;
+    margin-top: 20px;
+    font-size: 20px;
+    background-color: #1D232C;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+}
+
+.footer{
+    background-color: #1D232C;
+    padding: 30px;
+    color: white;
+}
+.footer h1{
+    font-size: 50px;
+    font-family:"Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.footer p{
+    font-size: 2vw;
+    margin-top: 10px;
+}
+.media_icon{
+    margin-top: 30px ;
+    display: flex;
+    gap: 5%;
+    
+    margin-bottom: 30px;
+}
+.footer i{
+    font-size: 30px;
+    cursor: pointer;
+
+}
+
+
+
+/* ------------------contact page------------------- */
+
+#menubar_con{
+    font-size: 20px;
+    display: none;
+    cursor: pointer;
+    
+}
+
+#close_menu_con{
+    font-size: 25px;
+    position: relative;
+    top: 30px;
+    left: 93%;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+.con_form{
+    background-color: #1D232C;
+    padding: 50px 30px;
+    margin: 20px 10%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+
+}
+.con_form h1{
+    font-family:"Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal ;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.form_content{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.form_name label{
+    margin-top: 20px;
+}
+.form_name input{
+    width: 100%;
+    height: 30px;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.form_mail label{
+    margin-top: 20px;
+}
+.form_mail input{
+    width: 100%;
+    height: 30px;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.form_textarea label{
+    margin-top: 20px;
+}
+.form_textarea textarea{
+    width: 100%;
+    height: 100px;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.form_content button{
+    padding: 10px 15px;
+    font-size: 30px;
+    width: 20%;
+    cursor: pointer;
+}
+
+
+
+
+
+/* ----------------collection page---------------------- */
+#close_collect{
+    position: absolute;
+    right: 300px;
+    top: 10px;
+    cursor: pointer;
+}
+.search_bar{
+    padding: 20px;
+    margin: 30px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.search_bar input{
+    position: relative;
+    width: 80%;
+    height: 25px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 1px black solid;
+    padding: 10px 20px;
+}
+.search_bar input:focus{
+    outline: none;
+}
+.search_bar i{
+    position: absolute;
+    right:11%;
+}
+.collection_box{
+    display: flex;
+    margin-bottom: 50px;
+    
+}
+.check_box_container{
+    border-right: 2px black solid;
+    
+    
+}
+.check_box{
+    padding:10px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 12%;
+    
+}
+.occasion{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.occasion_item{
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 10%;
+}
+.occasion_item label{
+    font-size: 30px;
+    
+}
+.occasion_item input{
+    height: 20px;
+    width: 20px;
+    
+}
+.colors{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.colors_item{
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 10%;
+}
+.colors_item label{
+    font-size: 30px;
+    
+}
+.colors_item input{
+    height: 20px;
+    width: 20px;
+}
+
+.arrival{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.arrival_item{
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 10%;
+}
+.arrival_item label{
+    font-size: 30px;
+    
+}
+.arrival_item input{
+    height: 20px;
+    width: 20px;
+}
+
+/* ------------colloction img------------ */
+.collection_img{
+    padding: 30px 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    width: 100%;
+    justify-content: space-between;
+    
+
+} 
+.collection_container{
+    margin:10px 30px ;
+    text-align: center;
+}
+.collection_container img{
+    width: 200px;
+    cursor: pointer;
+}
+ .collection_container p{
+    margin-top: 5px;
+} 
+
+@media screen and (max-width:1400px) {
+    .text_content h1{
+        font-size: 4.5vw;
+    }
+}
+@media screen and (max-width:1280px){
+    .popup{
+        font-size: 16px;
+    }
+    .popup_off{
+        font-size: 16px;
+    }
+    #close{
+        right: 30px;
+
+    }
+    #close_collect{
+        right: 30px;
+
+    }
+    .input_box p{
+        font-size: 20px;
+    }
+    .input_box h1{
+        font-size: 40px;
+    }
+    .collection_img{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+}
+@media screen and (max-width:1024px){
+    #menubar{
+        display: block;
+    }
+    #menubar_con{
+        display: block;
+    }
+    .header_elements{
+        display: none;
+    }
+    #close_menu{
+        left: 90%;
+    }
+    #close_menu_con{
+        left: 90%;
+    }
+    .image_slide{
+        gap: 20px;
+    }
+    .img_main{
+        margin-left:-0.5% ;
+    }
+    .costomer_header h1{
+        font-size: 10px;
+        padding-left:3px;
+    }
+    .costomer_header p{
+        margin-left: 5px;
+        font-size: 15px;
+    }
+    .costomer_container{
+        display: grid;
+        grid-template-columns:2fr 2fr;
+    }
+    .arrival_img{
+        display: grid;
+        grid-template-columns: 2fr 2fr;
+        width: 100%;
+        height:10%;
+    }
+    .input_box h1{
+        font-size: 30px;
+    }
+    .input_box p{
+        font-size: 20px;
+    }
+    .collection_img{
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+
+}
+@media screen and (max-width:800px){
+    .popup{
+        font-size: 12px;
+    }
+    .popup_off{
+        font-size: 12px;
+    }
+    #close{
+        right: 25px;
+        top: 13px;
+
+    }
+    #close_collect{
+        right: 25px;
+        top: 13px;
+
+    }
+    .header{
+        font-size: 12px;
+    }
+    #menubar{
+        display: block;
+    }
+    #menubar_con{
+        display: block;
+    }
+    .header_elements{
+        display: none;
+    }
+    .header_elements_link_menu{
+        font-size: 20px;
+
+    }
+    #close_menu{
+        left: 85%;
+    }
+    #close_menu_con{
+        left: 85%;
+    }
+    .main_image{
+        margin-bottom: 20px;
+    }
+    .brand_name{
+        width: 10%;
+    }
+    .brand_name p{
+        font-size: 12px;
+    }
+    .brand h1{
+        text-align: center;
+    }
+    .wanted_img i{
+        font-size: 25px;
+    }
+    .wanted_container{
+        gap: 15px;
+    }
+    .input_box p{
+        font-size: 15px;
+    }
+    
+    
+}
+@media screen and (max-width:650px){
+    .collection_img{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width:550px){
+
+    .costomer_container{
+        display: grid;
+        grid-template-columns:1fr;
+    }
+    .arrival_container button{
+        right: 20%;
+    }
+    .input_box p{
+        font-size: 10px;
+    }
+    
+    
+
+}
+
